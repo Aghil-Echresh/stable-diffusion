@@ -213,3 +213,10 @@ Thanks for open-sourcing!
 ```
 
 
+
+
+---
+
+## Project overview page
+
+A responsive HTML project overview is available in [project.html](./project.html). It is kept separate from the main application and upstream source files.
